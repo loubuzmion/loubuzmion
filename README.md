@@ -1,9 +1,9 @@
 # 👋 Hello, I'm Lou!
 📍 Auckland, New Zealand  
 📧 **Email:** [loulouisebuzmion@gmail.com](mailto:loulouisebuzmion@gmail.com)  
-🔗 **LinkedIn:** [Lou Buzmion](https://www.linkedin.com/in/lou-buzmion-5a8366102)  
-👩‍💻 **GitHub:** [loubuzmion](https://github.com/loubuzmion)  
-
+🔗 **LinkedIn:** [https://www.linkedin.com/in/lou-buzmion-5a8366102](https://www.linkedin.com/in/lou-buzmion-5a8366102)  
+👩‍💻 **GitHub:** [https://github.com/loubuzmion](https://github.com/loubuzmion)  
+▶️ **Youtube:** [https://youtu.be/lncSvhGSQ0Y](https://youtu.be/lncSvhGSQ0Y)
 ---
 🧨 _Data Analyst | Excel · SQL · Python · Power BI · Microsoft Fabric & Databricks | AI & Machine Learning | Turning Complex Data into Business Insights_
 
