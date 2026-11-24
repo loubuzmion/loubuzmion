@@ -2,7 +2,6 @@
 📍 Auckland, New Zealand  
 📧 **Email:** [loulouisebuzmion@gmail.com](mailto:loulouisebuzmion@gmail.com)  
 🔗 **LinkedIn:** [https://www.linkedin.com/in/lou-buzmion-5a8366102](https://www.linkedin.com/in/lou-buzmion-5a8366102)  
-👩‍💻 **GitHub:** [https://github.com/loubuzmion](https://github.com/loubuzmion)  
 ▶️ **Youtube:** [https://youtu.be/lncSvhGSQ0Y](https://youtu.be/lncSvhGSQ0Y)
 
 ---
