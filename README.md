@@ -27,7 +27,7 @@ After 10 years in warehousing and logistics, I'm reinventing my career through d
 ---
 
 ### 📊 Featured Data Analytics Projects
-- 🏦 **[Loan Default Prediction & Credit Risk Analysis (Python & Microsoft Fabric)]((https://github.com/loubuzmion/loan-default-prediction-microsoft-fabric.git))**  
+* **🏦 [Loan Default Prediction & Credit Risk Analysis (Python & Microsoft Fabric)]((https://github.com/loubuzmion/loan-default-prediction-microsoft-fabric.git))**  
   *Developed an end-to-end machine learning project analysing approximately 45,000 loan records using Logistic Regression, Random Forest, and Gradient-Boosted Trees (GBT). Achieved 93.37% accuracy and 79.45% Class 1 recall with GBT, integrating prediction results into Microsoft Fabric Lakehouse using PySpark and Delta tables.*
 * **🤖 [House Price Prediction – Machine Learning (Python)](https://github.com/loubuzmion/house-price-prediction-ml.git)**  
   *Predicted house prices across 500 property listings using Multiple Linear Regression vs. Random Forest in Python (`scikit-learn`), incorporating Exploratory Data Analysis (EDA), correlation analysis, and RMSE model evaluation.*
