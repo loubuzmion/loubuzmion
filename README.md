@@ -5,7 +5,7 @@
 ▶️ **Youtube:** [https://youtu.be/lncSvhGSQ0Y](https://youtu.be/lncSvhGSQ0Y)
 
 ---
-🧨 _Data Analyst | Excel · SQL · Python · Power BI · Microsoft Fabric & Databricks | AI & Machine Learning | Turning Complex Data into Business Insights_
+🧨 _Data Analyst | Excel · SQL · Python · Power BI · Microsoft Fabric | AI & Machine Learning | Turning Complex Data into Business Insights_
 
 ---
 ### 🌍 About Me
