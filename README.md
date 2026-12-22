@@ -1,32 +1,37 @@
-# 👋 Hello, I'm Lou!
-📍 Auckland, New Zealand  
-📧 **Email:** [loulouisebuzmion@gmail.com](mailto:loulouisebuzmion@gmail.com)  
-🔗 **LinkedIn:** [https://www.linkedin.com/in/lou-buzmion-5a8366102](https://www.linkedin.com/in/lou-buzmion-5a8366102)  
-▶️ **Youtube:** [https://youtu.be/lncSvhGSQ0Y](https://youtu.be/lncSvhGSQ0Y)
+# 👋 Hi there
 
----
-🧨 _Data Analyst | Excel · SQL · Python · Power BI · Microsoft Fabric | AI & Machine Learning | Turning Complex Data into Business Insights_
-
----
-### 🌍 About Me
-
-After 10 years in warehousing and logistics, I'm reinventing my career through data analytics. While technology wasn't part of my daily work, I've embraced continuous learning and am developing skills in Excel, SQL, Power BI, and data analysis. Passionate about turning data into insights and ready for my first opportunity in the tech industry.
+I'm **Lou Buzmion**, a Data Analyst based in Auckland, New Zealand, transitioning from 10 years in warehousing and logistics into data analytics and AI. I focus on turning complex datasets into practical business insights using Excel, SQL, Python, Power BI, and Microsoft Fabric.
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🚀 Expertise
 
-| **Category** | **Tools & Platforms** |
-| :--- | :--- |
-| **☁️ Cloud & Data Platforms** | Microsoft Fabric • Microsoft Azure • ETL Pipelines |
-| **🤖 Analytics** | Exploratory Data Analysis (EDA) • Time Series Forecasting • Predictive Modeling |
-| **📊 BI & Visualization** | Power BI (DAX, Power Query, Data Modeling) • Lucidchart • Data Storytelling • KPI Reporting |
-| **💻 Programming & SQL** | MySQL (Window Functions, CTEs, Joins) • Python (Pandas, NumPy, Matplotlib, Seaborn) |
-| **📗 Spreadsheets** | Microsoft Excel (Pivot Tables, XLOOKUP, Power Query, Data Validation, Automation) |
+Passionate about building clear analytical workflows and decision-ready reporting, I specialize in end-to-end data preparation, exploratory data analysis, and business intelligence using **Excel, SQL, Power BI, and Python**. While technology wasn't part of my day-to-day operations early in my career, continuous learning has helped me build strong fundamentals across data modeling, forecasting, and KPI reporting.
+
+Through my formal training and guidance from my tutors, I've applied everything I've studied into hands-on projects—working across machine learning and analytics pipelines including classification, regression, and lakehouse integration. You can explore those completed projects right here on my profile, where I focus on balancing statistical accuracy with clear stakeholder communication.
+
+Outside of analytics, I'm a resourceful, self-driven learner who enjoys continuous upskilling in Python and machine learning through online research and independent study. Away from the screen, I stay active focusing on my physical health and love tackling hands-on projects at home as a DIY dad.
 
 ---
 
-### 📊 Featured Data Analytics Projects
+### 💻 Tech Stack
+
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](#)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](#)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](#)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)](#)
+[![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)](#)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](#)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#)
+[![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white)](#)
+[![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](#)
+
+---
+
+### 📊 Featured Projects
+
 * **🏦 [Loan Default Prediction & Credit Risk Analysis (Python & Microsoft Fabric)](https://github.com/loubuzmion/loan-default-prediction-microsoft-fabric.git)**  
   *Developed an end-to-end machine learning project analysing approximately 45,000 loan records using Logistic Regression, Random Forest, and Gradient-Boosted Trees (GBT). Achieved 93.37% accuracy and 79.45% Class 1 recall with GBT, integrating prediction results into Microsoft Fabric Lakehouse using PySpark and Delta tables.*
 * **🤖 [House Price Prediction – Machine Learning (Python)](https://github.com/loubuzmion/house-price-prediction-ml.git)**  
@@ -46,6 +51,8 @@ After 10 years in warehousing and logistics, I'm reinventing my career through d
 * **🛒 [Supermarket Sales & Profitability Analysis (Excel Analytics Project)](https://github.com/loubuzmion/supermarket-sales-profitability-analysis.git)**  
   *Business intelligence case study built in Microsoft Excel. Features multi-criteria filtering, lookup functions, date normalization, customer behavior segmentation, and profitability modeling with visual reporting.*
 
+* 📂 **Portfolio Repositories:** [Explore all my repositories](https://github.com/loubuzmion?tab=repositories)
+
 ---
 
 ### 🎓 Education
@@ -56,10 +63,12 @@ After 10 years in warehousing and logistics, I'm reinventing my career through d
 
 ---
 
-### 🌟 Let's Connect!
+### 🌐 Socials & Contact (Let's Connect!)
 
 I'm always open to collaborating on data projects, discussing business analytics, or connecting about **Data Analyst / BI Analyst** opportunities in New Zealand!
 
-* 🔗 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/lou-buzmion-5a8366102)
-* 📂 **Portfolio Repositories:** [Explore all my repositories](https://github.com/loubuzmion?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:loulouisebuzmion@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lou-buzmion-5a8366102)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/IncSvhGSQ0Y)
 
+> "Turning complex data into clear business decisions."
